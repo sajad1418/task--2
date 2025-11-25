@@ -1,0 +1,29 @@
+From: "Raghav Menon (Director - Finance)" <r.menon@company-finance-portal.com>
+To: sajad.k@yourcompany.example
+Subject: Need Updated Vendor Payment Report Before 3 PM
+
+Hi Sajad,
+
+I just stepped out of a meeting with the CFO and she needs the **updated vendor payment summary** for last quarter. 
+I know you're handling the reporting workflow this week, so I’m sending this directly to you.
+
+Please download the attached sheet, review the highlighted sections, and re-upload it using the secure dashboard link below:
+https://internal-review.company-finance-portal.com/session/secure-login?id=48751
+
+**Important**: This link is temporary and expires in the next 45 minutes.  
+I need this before 3 PM so that I can finalize the numbers for our audit review.
+
+Also, avoid discussing this with the rest of the team until the updated figures are confirmed. The CFO wants this handled quietly for now.
+
+Let me know once completed.  
+— Raghav  
+Director, Finance Division  
+r.menon@company-finance-portal.com  
++91 9823 45 7891
+
+Attachment:
+Vendor_Payment_Review_Q4.xlsx
+
+---------------------------------------------------
+This message contains confidential information intended only for internal review.
+Do not forward without authorization.
